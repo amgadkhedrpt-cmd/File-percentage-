@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BODYFIX - Clinic Analyzer</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <style>
+        :root {
+            --bg-main: #0a0e17;
+            --bg-container: #121824;
+            --bg-section: #1c2333;
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --brand-pink: #ec4899;
+            --brand-blue: #00b4d8;
+            --border-color: #2e3748;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-container);
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--border-color);
+        }
+
+        .logo-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+        }
+        .logo-text {
+            font-size: 38px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin: 0;
+            color: var(--brand-pink);
+            display: inline-block;
+        }
+        .logo-text span {
+            color: var(--brand-blue);
+        }
+        .logo-sub {
+            display: block;
+            font-size: 14px;
+            color: #ffffff;
+            letter-spacing: 4px;
+            margin-top: 5px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .step-box {
+            background: #1e293b;
+            border-right: 6px solid var(--brand-pink);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 6px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #cbd5e1;
+        }
+
+        .grid-inputs {
+            display: grid;
+          
